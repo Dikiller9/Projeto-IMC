@@ -1,0 +1,81 @@
+/*RESET*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+h1{
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 30px;
+    text-align: center;
+    color: black;
+}
+
+body{
+    background: url(/IMG/image.png); 
+    display: flex;
+    flex-direction: column;
+    font-family: sans-serif; 
+    align-items: center;
+    justify-content: center;
+    background-size: cover; /*ajusta o tamanho da imagem na pagina*/
+}
+
+.painel{
+    background: rgb(219, 217, 217);
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+    box-shadow: 0 10px 10px rgb(77, 77, 77);
+    text-align: center;
+}   
+
+.campo{
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 15px;
+    background: white;
+    border-color: black;
+    margin: 10px;
+}
+
+.btn{
+    background-color: rgb(42, 141, 190);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 15px;
+    margin: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: orangered;
+    color: white;
+}
+
+.resultado{
+    font-size: 20px;
+    font-weight: 500;
+   
+}
+
+.reset-btn{
+    background-color: rgb(42, 141, 190);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 15px;
+    margin: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.reset-btn:hover{
+     background-color: orangered;
+    color: white;
+}
+

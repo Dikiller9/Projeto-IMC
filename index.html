@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I M C</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Índice de Massa Corporal</h1>
+
+    <div class="painel">
+
+        <b><i>SUA ALTURA (CM):</i></b> 
+        <input 
+            type="number" 
+            class="campo" 
+            id="altura" 
+            placeholder="Digite sua altura em cm"
+        >
+
+        <b><i>SEU PESO (KG): </i></b>
+        <input 
+            type="number" 
+            class="campo" 
+            id="peso" 
+            placeholder="Digite seu peso em kg"
+        >
+
+        <!-- Botão que executa o cálculo do IMC ao ser clicado -->
+        <button class="btn" id="btn">Calcular IMC</button>
+        
+        <!-- Campo de texto desabilitado que exibe o resultado do IMC -->
+        <input 
+            disabled 
+            type="text" 
+            class="campo" 
+            id="resultado-imc"
+        >
+
+        <!-- Texto que exibe a condição do peso (ex: normal, sobrepeso, etc.) -->
+        <h4 class="resultado">
+            <b><i>CONDIÇÃO DO PESO: </i></b>
+            <span id="condicao-peso"></span>
+        </h4>
+
+       <button class="reset-btn" id="reset-btn">Resetar</button>
+        
+    </div>
+  
+    <script src="script.js"></script>
+
+</body>
+</html>
